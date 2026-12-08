@@ -1,0 +1,6 @@
+{
+  "name": "Подача — Доставка еды",
+  "description": "Интерактивный сервис доставки еды из городских ресторанов с конструктором блюд, корзиной и отслеживанием заказа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
